@@ -1,0 +1,12 @@
+{
+  "name": "brasil-pvp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Plataforma comunitária de tiers e avaliações de PvP Minecraft",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
